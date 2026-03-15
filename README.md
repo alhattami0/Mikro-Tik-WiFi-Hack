@@ -19,7 +19,7 @@ Mikro-Tik-WiFi-Hack is a Python script designed to generate random numbers with 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/alhattami0/Mikro-Tik-WiFi-Hack.git
+   git clone https://github.com/eyadcsdev/Mikro-Tik-WiFi-Hack.git
    ```
 2. Navigate to the project directory:
 bash
