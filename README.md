@@ -47,7 +47,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 Author
 Eyad Alhattami
+---
 Website: https://eyadcs.dev
+---
 GitHub: https://github.com/alhattami0
 ---
 Acknowledgements
