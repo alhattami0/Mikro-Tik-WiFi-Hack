@@ -50,7 +50,7 @@ Eyad Alhattami
 ---
 Website: https://eyadcs.dev
 ---
-GitHub: https://github.com/alhattami0
+GitHub: https://github.com/eyadcsdev
 ---
 Acknowledgements
 Special thanks to the open-source community for their support and contributions.
